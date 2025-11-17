@@ -1,0 +1,4 @@
+Summary: Search for product does nothing.
+Steps: 1) Open homepage; 2) Search product
+Actual: No change in cart count, no confirmation.
+Expected: Item Shown

@@ -1,0 +1,4 @@
+Summary: Change quantity from 1 to 2 oe 2 to 7 doesnothing.
+Steps: 1) Open homepage; 2) Click product; 3) Click Add to Cart. 4l change quantity
+Actual: No change in cart count, no confirmation.
+Expected: Item added, cart count increments or confirmation shown.

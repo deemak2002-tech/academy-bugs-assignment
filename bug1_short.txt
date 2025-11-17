@@ -1,0 +1,4 @@
+Summary: Add to Cart button on product page does nothing.
+Steps: 1) Open homepage; 2) Click product; 3) Click Add to Cart.
+Actual: No change in cart count, no confirmation.
+Expected: Item added, cart count increments or confirmation shown.
